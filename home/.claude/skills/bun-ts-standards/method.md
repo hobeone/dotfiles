@@ -1,0 +1,1 @@
+../../../../skills-shared/bun-ts-standards/method.md
